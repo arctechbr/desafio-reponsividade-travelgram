@@ -1,0 +1,22 @@
+.nav-bar {
+  justify-content: space-between;
+  align-items: center;
+
+  & ul {
+    align-items: center;
+  }
+
+  & a {
+    font: var(--fs-xl);
+    color: var(--text-color-secondary);
+
+    &:hover {
+      color: var(--brand-color);
+      transition: 0.2s all;
+    }
+  }
+}
+
+.img-profile img {
+  width: 40px;
+}
