@@ -17,7 +17,7 @@ span {
   gap: 1rem;
   width: 17.5rem;
 
-  padding-left: 1rem;
+  padding: 1rem;
 
   & li {
     display: flex;
